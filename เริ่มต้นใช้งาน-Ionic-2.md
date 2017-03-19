@@ -1,16 +1,40 @@
 # การสร้าง App Ionic โดยใช้ Command line โดยใช้ Template
->ionic start [Appname] [TemplateName] --v2
+> _ionic start [Appname] [TemplateName] --v2_
 
 ## 1. Blank Template 
 > ionic start myblank blank --v2
 
+> cd myblank
+
+> ionic serve
+
 ## 2. Tabs Template 
 > ionic start mytabs tabs --v2
+
+> cd mytabs 
+
+> ionic serve
 
 ## 3. SideMenu Template
 > ionic start mysidemenu sidemenu --v2
 
+> cd mysidemenu
+
+> ionic serve
+
 ## 4. Tutorial Template
 > ionic start mytutorial tutorial --v2
 
-****
+> cd mytutorial
+
+> ionic serve
+
+***
+
+#  การสร้าง Page ใน App เพิ่ม
+> _ionic g page <PageName>_
+> ionic g page myPage
+
+
+
+
