@@ -32,12 +32,13 @@
 ***
 
 #  การสร้าง Page เพิ่มใน App 
-> _ionic g page <PageName>_
+> _ionic g page [PageName]_
 
 > ionic g page myPage
 
 # การสร้าง Provider(Service)
-> _ionic g provider ProviderName_
+> _ionic g provider [ProviderName]_
+
 > ionic g provider MyProvider
 
 
