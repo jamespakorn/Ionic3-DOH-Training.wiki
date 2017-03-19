@@ -7,28 +7,28 @@
 
 > cd myblank
 
-> ionic serve
+> ionic serve   หรือ  ionic serve -l
 
 ## 2. Tabs Template 
 > ionic start mytabs tabs --v2
 
 > cd mytabs 
 
-> ionic serve
+> ionic serve  หรือ  ionic serve -l
 
 ## 3. SideMenu Template
 > ionic start mysidemenu sidemenu --v2
 
 > cd mysidemenu
 
-> ionic serve
+> ionic serve  หรือ  ionic serve -l
 
 ## 4. Tutorial Template
 > ionic start mytutorial tutorial --v2
 
 > cd mytutorial
 
-> ionic serve
+> ionic serve  หรือ  ionic serve -l
 
 ***
 
