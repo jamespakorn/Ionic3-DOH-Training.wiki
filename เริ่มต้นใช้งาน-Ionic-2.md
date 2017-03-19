@@ -1,4 +1,5 @@
-# การสร้าง App Ionic โดยใช้ Command line โดยใช้ Template
+#  การสร้าง App Ionic โดยใช้ Command line โดยใช้ Template 
+
 > _ionic start [Appname] [TemplateName] --v2_
 
 ## 1. Blank Template 
@@ -40,7 +41,6 @@
 > _ionic g provider [ProviderName]_
 
 > ionic g provider MyProvider
-
 
 
 
