@@ -1,3 +1,3 @@
 # การพัฒนา Mobile Application ด้วย Ionic 2
-![](/images/ionic2-HybridApp.jpg)
+![](https://github.com/jamespakorn/Ionic2-Anamai-Training/blob/master/images/ionic2-HybridApp.jpg)
 
