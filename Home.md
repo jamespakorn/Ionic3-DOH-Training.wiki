@@ -1,1 +1,1 @@
-Welcome to the Ionic2-Anamai-Training wiki!
+การพัฒนา Mobile Application ด้วย Ionic 2
